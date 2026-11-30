@@ -161,8 +161,7 @@ export async function addTeamMember(req, res) {
 export async function removeTeamMember(req, res) {
   try {
     const { id: userId } = req.user;
-        const { teamId } = req.
-        ;
+        const { teamId } = req.params
 
     if(!mongoose.Types.ObjectId.isValid(teamId)){
         return res.status(400).json({
